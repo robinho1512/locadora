@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Locadora Tudo em Tela</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Tudo em Tela 🎬</h1>
+    <nav>
+      <button onclick="navegar('inicio')">Início</button>
+      <button onclick="navegar('catalogo')">Catálogo</button>
+      <button onclick="navegar('eventos')">Eventos</button>
+      <button onclick="navegar('painel')">Painel</button>
+      <button onclick="navegar('carrinho')">Carrinho</button>
+      <button onclick="navegar('login')">Login</button>
+      <button onclick="navegar('contato')">Contato</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="tela ativa">
+      <h2>Bem-vindo à Tudo em Tela!</h2>
+      <p>A locadora mais completa do Brasil. Explore filmes, jogos, eventos e muito mais.</p>
+    </section>
+
+    <section id="catalogo" class="tela">
+      <h2>🎞️ Catálogo</h2>
+      <div class="grid">
+        <div>Filme: Matrix</div>
+        <div>Série: Breaking Bad</div>
+        <div>Jogo: God of War</div>
+        <div>Filme: Interstellar</div>
+        <div>Jogo: FIFA 25</div>
+      </div>
+    </section>
+
+    <section id="eventos" class="tela">
+      <h2>🎉 Eventos</h2>
+      <ul>
+        <li>Maratona Harry Potter - 02/11</li>
+        <li>Oficina de Roteiro - 10/11</li>
+        <li>Noite do Cosplay - 15/11</li>
+        <li>Quiz de Cinema - 20/11</li>
+      </ul>
+    </section>
+
+    <section id="painel" class="tela">
+      <h2>👤 Painel do Cliente</h2>
+      <p>Usuário logado: <span id="usuario-logado">Nenhum</span></p>
+      <button onclick="sair()">Sair</button>
+    </section>
+
+    <section id="carrinho" class="tela">
+      <h2>🛒 Carrinho</h2>
+      <ul id="lista-carrinho">
+        <li>Matrix</li>
+        <li>God of War</li>
+      </ul>
+      <button onclick="finalizarLocacao()">Finalizar Locação</button>
+      <p id="mensagem-carrinho"></p>
+    </section>
+
+    <section id="login" class="tela">
+      <h2>🔐 Login</h2>
+      <form onsubmit="fazerLogin(event)">
+        <input type="text" id="usuario" placeholder="Usuário" required />
+        <input type="password" id="senha" placeholder="Senha" required />
+        <button type="submit">Entrar</button>
+      </form>
+      <p id="mensagem-login"></p>
+    </section>
+
+    <section id="contato" class="tela">
+      <h2>📬 Contato</h2>
+      <form onsubmit="enviarMensagem(event)">
+        <input type="text" placeholder="Seu nome" required />
+        <input type="email" placeholder="Seu e-mail" required />
+        <textarea placeholder="Sua mensagem" required></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+      <p id="mensagem-contato"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Tudo em Tela. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
